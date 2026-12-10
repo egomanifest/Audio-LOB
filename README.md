@@ -12,7 +12,7 @@ The main window lets you search the voice-line catalog, choose one line, and ass
 ## Disclaimer
 - This utility is still in development. A lot of the features are at risk of not working.
 - If they do not work, please contact me on my discord @gunsmith.cats and be kind enough to inform me where the utility fails
-- This tool cannot yet implement new audio files to function at different times. We are simply replacing existing files here for new audio.
+- This tool cannot yet implement new audio files to function at new moments. We are simply replacing existing files here for new audio.
 - This tool is a simple fan made utility, no copyrighted assets are shipped with it. Nor is this tool affiliated with Blackbird interactive or Take Two publishing.
 - The tool does possess a numerical list of the names of assets for selected audio for comparison with the actual files themselves.  
 
