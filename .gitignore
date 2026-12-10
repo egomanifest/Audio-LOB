@@ -1,0 +1,12 @@
+# Build outputs and packaged helper
+build/
+dist/
+DoKAudioExtract.spec
+*.pyd
+
+# Locally generated sound lists and extraction output
+voice-index.tsv
+audio-index.tsv
+catalogs/
+extracted/
+*.log
