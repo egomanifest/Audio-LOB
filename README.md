@@ -50,12 +50,6 @@ This removes Audio(LOB)’s owned plugin folder and its installed replacement. I
 
 Open **Tools > Audio extractor**. Search the indexed AudioClips, choose an output folder, then select a clip and choose **Extract selected clip**, or select an asset and choose **Extract all from this asset**. Extracted files are written to the chosen folder. Some formats or damaged assets may not decode; when extracting a whole asset, the tool skips failed clips and continues with the others.
 
-## Interface and identity
-
-- The main window is fixed-size and square, with a dark theme.
-- Audio(LOB) uses the supplied logo as its application and window icon.
-- The footer reads **Made by EgoManifest**.
-
 ## Troubleshooting
 
 **The game folder is rejected:** Select the folder containing the game’s `Data` and `BepInEx` folders, not the Steam library folder above it.
