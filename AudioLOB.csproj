@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A9B6D8C4-8A4F-4BD4-9281-3DA5C6D8F2A1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DoKSoundSwap</RootNamespace>
+    <AssemblyName>AudioLOB</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <ApplicationIcon>AudioLOB.ico</ApplicationIcon>
+    <ApplicationManifest>AudioLOB.manifest</ApplicationManifest>
+    <AppConfig>AudioLOB.exe.config</AppConfig>
+    <StartupObject>DoKSoundSwap.Program</StartupObject>
+    <LangVersion>7.3</LangVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="NAudio"><HintPath>lib\NAudio.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="NAudio.Vorbis"><HintPath>lib\NAudio.Vorbis.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="NVorbis"><HintPath>lib\NVorbis.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.ValueTuple"><HintPath>lib\System.ValueTuple.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AudioLOB.cs" />
+    <EmbeddedResource Include="AudioLOB.ico"><LogicalName>DoKSoundSwap.AudioLOB.ico</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="dist\DoKAudioExtract.exe"><LogicalName>DoKSoundSwap.DoKAudioExtract.exe</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="SoundReplacementPlugin.dll"><LogicalName>DoKSoundSwap.SoundReplacementPlugin.dll</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="lib\NAudio.dll"><LogicalName>DoKSoundSwap.Dependencies.NAudio.dll</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="lib\NAudio.Vorbis.dll"><LogicalName>DoKSoundSwap.Dependencies.NAudio.Vorbis.dll</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="lib\NVorbis.dll"><LogicalName>DoKSoundSwap.Dependencies.NVorbis.dll</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="lib\System.ValueTuple.dll"><LogicalName>DoKSoundSwap.Dependencies.System.ValueTuple.dll</LogicalName></EmbeddedResource>
+    <None Include="AudioLOB.manifest" />
+    <None Include="README.md" />
+    <None Include="THIRD-PARTY-NOTICES.md" />
+    <None Include="Licenses\*.txt" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,31 @@
+# Visual Studio and compiler outputs
+.vs/
+bin/
+obj/
+*.pdb
+*.user
+*.suo
+
+# PyInstaller working files. The packaged helper in dist is a required
+# build input for AudioLOB.csproj and must remain tracked.
+build/
+dist/*
+!dist/DoKAudioExtract.exe
+
+# Local package downloads and generated diagnostic output
+packages/
+packages-legacy/
+packaged-diagnostic-fixed/
+preview-diagnostic/
+SourceCode.zip
+
+# Generated local game catalogs, logs, and extracted audio
+voice-index.tsv
+audio-index.tsv
+catalogs/
+extracted/
+*.log
+
+# Release builds should be attached to GitHub Releases, not committed here
+/AudioLOB.exe
+/AudioLOB-*.exe
